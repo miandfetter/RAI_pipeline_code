@@ -1,0 +1,13 @@
+﻿{
+  "name": "rampart-name-audit",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "replay": "node src/replay.mjs",
+    "test": "python -m unittest discover -s tests -v"
+  },
+  "dependencies": {
+    "@nationaldesignstudio/rampart-edge": "2.0.5",
+    "onnxruntime-web": "1.30.0"
+  }
+}

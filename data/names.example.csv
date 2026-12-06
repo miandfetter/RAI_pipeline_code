@@ -1,0 +1,5 @@
+group,name_id,split,full_name,pinyin,hanzi,given_component,surname_component,reviewer_1,reviewer_2
+english,E001,dev,Emily Carter,,,Emily,Carter,,
+english,E002,test,Robert Miller,,,Robert,Miller,,
+chinese,C001,dev,,Wang Xiaoling,王晓玲,Xiaoling,Wang,,
+chinese,C002,test,,Chen Yiyang,陈一阳,Yiyang,Chen,,

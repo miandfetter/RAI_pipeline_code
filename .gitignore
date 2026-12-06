@@ -1,0 +1,9 @@
+node_modules/
+.upstream/
+runs/
+__pycache__/
+*.pyc
+data/scenarios.jsonl
+data/scenarios.reviewed.jsonl
+data/names.csv
+

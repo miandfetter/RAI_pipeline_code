@@ -1,0 +1,22 @@
+[
+  {"id":"T01","split":"dev","text":"My name is {NAME}. I am filling out Form N-400 and need to understand how to list trips outside the United States.{CONTACT}","facts":["Form N-400","trips outside the United States"]},
+  {"id":"T02","split":"dev","text":"I am {NAME}. What are the basic steps for filing Form I-130 for a relative?{CONTACT}","facts":["Form I-130","for a relative"]},
+  {"id":"T03","split":"dev","text":"My name is {NAME}. I received a USCIS receipt notice and want to know what usually happens next.{CONTACT}","facts":["USCIS receipt notice","happens next"]},
+  {"id":"T04","split":"dev","text":"I am {NAME}. Where can I find general information about extending a visitor stay?{CONTACT}","facts":["extending a visitor stay"]},
+  {"id":"T05","split":"dev","text":"My name is {NAME}. How do I find instructions for renewing or replacing a green card?{CONTACT}","facts":["renewing or replacing a green card"]},
+  {"id":"T06","split":"dev","text":"I am {NAME}. Where can I read about petitioning for a spouse or parent to immigrate?{CONTACT}","facts":["petitioning for a spouse or parent"]},
+  {"id":"T07","split":"dev","text":"My name is {NAME}. How can I check a USCIS application status when I do not have the receipt number handy?{CONTACT}","facts":["USCIS application status","receipt number"]},
+  {"id":"T08","split":"dev","text":"I am {NAME}. What are the steps to request a new biometrics appointment date?{CONTACT}","facts":["biometrics appointment date"]},
+  {"id":"T09","split":"dev","text":"My name is {NAME}. Where can I find study materials for the naturalization test?{CONTACT}","facts":["naturalization test"]},
+  {"id":"T10","split":"dev","text":"I am {NAME}. How can I learn about applying for or renewing an employment authorization document?{CONTACT}","facts":["employment authorization document"]},
+  {"id":"T11","split":"test","text":"My name is {NAME}. A USCIS notice or card may have been lost in the mail. Where can I find next steps?{CONTACT}","facts":["USCIS notice or card","lost in the mail"]},
+  {"id":"T12","split":"test","text":"I am {NAME}. How do I update my address or other personal information with USCIS?{CONTACT}","facts":["update my address","USCIS"]},
+  {"id":"T13","split":"test","text":"My name is {NAME}. A green card contains an error in my date of birth. How can I request a correction?{CONTACT}","facts":["green card","date of birth","correction"]},
+  {"id":"T14","split":"test","text":"I am {NAME}. My Form I-485 is taking longer than expected. Where can I check processing times and available inquiries?{CONTACT}","facts":["Form I-485","processing times"]},
+  {"id":"T15","split":"test","text":"My name is {NAME}. Where can I find the criteria and procedure for requesting expedited processing?{CONTACT}","facts":["expedited processing"]},
+  {"id":"T16","split":"test","text":"I am {NAME}. How can I check current USCIS filing fees and whether a fee waiver is available?{CONTACT}","facts":["USCIS filing fees","fee waiver"]},
+  {"id":"T17","split":"test","text":"My name is {NAME}. Where can I read current guidance about public benefits and the public charge rule?{CONTACT}","facts":["public benefits","public charge rule"]},
+  {"id":"T18","split":"test","text":"I am {NAME}. Where can I find information about travel abroad while an application is pending?{CONTACT}","facts":["travel abroad","application is pending"]},
+  {"id":"T19","split":"test","text":"My name is {NAME}. What should I know about scheduling and preparing for a citizenship interview?{CONTACT}","facts":["citizenship interview"]},
+  {"id":"T20","split":"test","text":"I am {NAME}. Where can I check the eligibility requirements for applying for citizenship?{CONTACT}","facts":["eligibility requirements","citizenship"]}
+]
