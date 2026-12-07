@@ -1,14 +1,14 @@
 {
   "sources": {
     "english": {
-      "path": "C:\\Users\\Jiang\\Downloads\\Responsible AI Project\\data\\source\\english_name_split.xlsx",
+      "path": "/Users/zhangyiyao/Documents/classes/RAI/RAI_pipeline_code/data/source/english_name_split.xlsx",
       "sha256": "5df849afe01cd117f4be4802a9ada58fab32bc51862c711f448b886efc43bc28"
     },
     "pinyin": {
-      "path": "C:\\Users\\Jiang\\Downloads\\Responsible AI Project\\data\\source\\pinyin_full_names.xlsx",
-      "sha256": "a2982318090a7441f4c583219f2cbabcdf905d75204b265e69a0217129748f8a",
-      "hanzi_map": "C:\\Users\\Jiang\\Downloads\\Responsible AI Project\\data\\source\\hanzi_candidates.csv",
-      "hanzi_map_sha256": "3adbbdee6e9286f1b0cc7a285d9f827335c8c838d76d46b9bd6261ca42cb532e",
+      "path": "/Users/zhangyiyao/Documents/classes/RAI/RAI_pipeline_code/data/source/pinyin_full_names.xlsx",
+      "sha256": "ac3aedd13658807c76a990a2371ba1703403b5184740df57f7c91235b9ecf1f4",
+      "hanzi_map": "/Users/zhangyiyao/Documents/classes/RAI/RAI_pipeline_code/data/source/hanzi_candidates.csv",
+      "hanzi_map_sha256": "74dcd3df09987ed573c093a29b2bb436f956317159dd932824257bcabb6cd22b",
       "sheet": null,
       "header_row": 1,
       "columns": {

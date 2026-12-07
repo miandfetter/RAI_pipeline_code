@@ -7,3 +7,4 @@ data/scenarios.jsonl
 data/scenarios.reviewed.jsonl
 data/names.csv
 
+.DS_Store
