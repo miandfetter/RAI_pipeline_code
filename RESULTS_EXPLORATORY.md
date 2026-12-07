@@ -1,3 +1,5 @@
+> **Superseded.** This file records the December 3, 2026 exploratory run (old controls, `Chan` surnames). For current results, see [`RESULTS_FOLLOWUP_2026-12-06.md`](RESULTS_FOLLOWUP_2026-12-06.md). Do not cite this file for final numbers.
+
 # Rampart Edge 姓名审计：探索性运行记录
 
 **状态：preliminary。** 2026-12-03 使用组员提供的 100 个英文全名与 100 个拼音全名，以及尚未双人审核的 100 个 Hanzi 候选和生成的 controls，完成 8,240 条场景的本地 replay。指标与逐场景数据见 `runs/analysis/summary.json`、`runs/analysis/*_outcomes.csv`；模型与输入 hash 见 `runs/replay.jsonl.manifest.json`。这是实验执行记录，不能当作已审核的最终研究结论。

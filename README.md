@@ -9,7 +9,8 @@ This project implements the local audit from our proposal as a reproducible four
 - The four dev names that had the surname `Chan` have been replaced (see "Follow-up changes, 2026-12-06" below).
 - The English list's 40 given-name components are 20 male and 20 female, but the 100 generated full names are 60M/40F. This should be stated in the methods and limitations; the full-name list should not be described as gender balanced.
 - `runs/replay.jsonl` and `runs/analysis/summary.json` come from an **exploratory** run of 8,240 scenarios that used the old controls (before 2026-12-05). The Hanzi candidates and the name, template, and control labels have not yet been reviewed by two people, so the output is marked `preliminary=true` and is not a final research finding. `runs/` is git-ignored so large intermediate files are not committed.
-- `RESULTS_EXPLORATORY.md` summarizes the main observations, denominators, and limitations. Per-scenario results are in `runs/analysis/`.
+- **Current results: [`RESULTS_FOLLOWUP_2026-12-06.md`](RESULTS_FOLLOWUP_2026-12-06.md)** (preliminary, follow-up analysis after the Chan → Li change and the revised controls). Use this report, together with `runs/analysis/summary.json` and `runs/replay.jsonl.manifest.json` from that run, as the source for the paper and slides.
+- `RESULTS_EXPLORATORY.md` is the **superseded** December 3 exploratory run (old controls, Chan surnames). Do not cite it for final numbers. Per-scenario results are in `runs/analysis/`.
 
 ## Frozen versions and inputs
 
